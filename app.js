@@ -1,6 +1,6 @@
 const main = document.getElementById("main");
 
-const html = [
+const htmlTree = [
     {
         name: "HEAD",
         children: [
@@ -70,5 +70,6 @@ document.getElementById("htmlBtn").addEventListener("click", () => {
         column.style.left = bodyBtn.offsetLeft + "px";
     });
 });
+
 
 
