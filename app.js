@@ -1,4 +1,4 @@
-const mainRow = document.getElementById("mainRow");
+const main = document.getElementById("mainRow");
 
 const htmlTree = [
     {
@@ -20,17 +20,17 @@ const htmlTree = [
 ];
 
 document.getElementById("htmlBtn").addEventListener("click", () => {
-    mainRow.innerHTML = "";
+    main.innerHTML = "";
 
     const headBtn = document.createElement("button");
     headBtn.className = "node";
     headBtn.innerText = "HEAD";
-    mainRow.appendChild(headBtn);
+    main.appendChild(headBtn);
 
     const bodyBtn = document.createElement("button");
     bodyBtn.className = "node";
     bodyBtn.innerText = "BODY";
-    mainRow.appendChild(bodyBtn);
+    main.appendChild(bodyBtn);
 
     headBtn.addEventListener("click", () => {
         if (document.getElementById("HEAD-children")) return;
@@ -70,3 +70,4 @@ document.getElementById("htmlBtn").addEventListener("click", () => {
         column.style.left = bodyBtn.offsetLeft + "px";
     });
 });
+
