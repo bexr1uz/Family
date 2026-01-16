@@ -1,4 +1,4 @@
-const main = document.getElementById("mainRow");
+const main = document.getElementById("main");
 
 const htmlTree = [
     {
